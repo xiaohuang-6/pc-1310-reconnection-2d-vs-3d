@@ -1,0 +1,30 @@
+{
+  "problem_id": "PC-1310",
+  "title": "When can a two-dimensional model predict a three-dimensional reconnection rate?",
+  "shard_count": 5,
+  "shard_files": [
+    "results_0.json.gz",
+    "results_1.json.gz",
+    "results_12.json.gz",
+    "results_2.json.gz",
+    "results_3.json.gz"
+  ],
+  "headline": "46-run 2D vs 3D resistive reconnection comparison (`R_glob_peak in [0.0053, 0.0685]`, `R_loc_max` up to `0.0812`)",
+  "metrics": {
+    "n_runs": 46
+  },
+  "checks": [
+    {
+      "fn": "ALL",
+      "kind": "agg_runs_sum_max",
+      "key": "R_glob_peak",
+      "val": 0.068546381
+    },
+    {
+      "fn": "ALL",
+      "kind": "agg_runs_sum_min",
+      "key": "R_glob_peak",
+      "val": 0.0053344708
+    }
+  ]
+}

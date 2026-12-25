@@ -1,4 +1,5 @@
-PC-1310 PHYSICS VERIFICATION: PASS
-shards=5 extra_archives=2 physics_checks_verified=20 manifest_files=10
-run_records=46 unique_configs=44 inc_strict=31 inc_1e4=30 non_peak_t0=1 at_t_end_36=11
-tamper_tests={'bad_manifest_sha': 'REJECTED', 'perturbed_shard_count': 'REJECTED', 'perturbed_peak_rate': 'REJECTED', 'perturbed_t0_flag': 'REJECTED', 'perturbed_grid_ratio': 'REJECTED', 'perturbed_rmix_excess': 'REJECTED'}
+PC-1310 PHYSICS VERIFICATION (REV-2): PASS
+shards=5 extra_archives=4 physics_checks_verified=42 manifest_files=13
+rev1_records=46 unique=44 inc_strict=31 non_peak_t0=1
+rev2_flux_runs=83 flux_matched_rev1=63 flux_at_t36=18 flux_at_t35=2
+tamper_tests={'bad_manifest_sha': 'REJECTED', 'perturbed_shard_count': 'REJECTED', 'perturbed_peak_rate': 'REJECTED', 'perturbed_t0_flag': 'REJECTED', 'perturbed_grid_ratio': 'REJECTED', 'perturbed_rmix_excess': 'REJECTED', 'perturbed_flux_phi': 'REJECTED', 'perturbed_flux_ratio': 'REJECTED'}

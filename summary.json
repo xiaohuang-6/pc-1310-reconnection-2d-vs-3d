@@ -1,6 +1,7 @@
 {
   "problem_id": "PC-1310",
   "title": "When can a two-dimensional model predict a three-dimensional reconnection rate?",
+  "revision": 2,
   "shard_count": 5,
   "shard_files": [
     "results_0.json.gz",
@@ -11,9 +12,11 @@
   ],
   "extra_files": [
     "refinement_2d_3d.json.gz",
-    "bg_baselines.json.gz"
+    "bg_baselines.json.gz",
+    "flux_sweeps.json.gz",
+    "flux_baselines_and_refinement.json.gz"
   ],
-  "headline": "46 archived records (44 unique resistive-MHD runs, eta_b=0.004, eta_0=0.036, di=0); post-t=0 peak R_glob_max in [0.0054, 0.0685] (3D: [0.0054, 0.0451], 2D: [0.0547, 0.0685]; Bg=2,L=2 excluded as non-growing t=0 max=0.00533); R_3D/R_2D tracks L_active/Lz within -3% to +10% of R_2D (grid uncertainty ~+/-0.02 on R_3D/R_2D at Bg=0,L=32 despite >=25% raw-rate drift)",
+  "headline": "Revision 2 adds z-averaged magnetic-flux reconnection rate -dPhi/dt across all 44 unique 256x128(x160) configs + 39 baseline/refinement runs (83 total; 63 match rev-1 R_glob to <=5.0e-10). Reproduces 2D Bg=0 t=19 benchmarks (-dPhi/dt=0.113 vs R_glob=0.0685 at 256x128; 0.112 vs 0.0388 at 128x64). With -dPhi/dt (max over t<=36), rates span [0.00800, 0.11744] (3D: [0.00800, 0.10774], 2D: [0.11086, 0.11744]); Bg=0 tracks R_mix within -0.007 to -0.030 R_2D (ratio grid uncertainty +/-0.002 at t=19, +/-0.01 full t<=36), whereas guide-field runs show large resolution-dependent excesses up to +0.126/+0.303/+0.406 R_2D (Bg=0.5/1/2) and patchy fixed-L_tot=16 spread jumps from 1.5% (R_glob) to 22.8% (-dPhi/dt, 24.6% at 320x160x200), with Bg>=0.5 ratio grid uncertainty >= +/-0.05 (non-converged due to 55%-85% numerical reconnection in eta_b=0.004 exterior).",
   "metrics": {
     "n_run_records": 46,
     "n_unique_configs": 44,
@@ -25,7 +28,13 @@
     "n_at_t_end_36": 11,
     "n_at_t_35": 3,
     "n_refinement_runs": 11,
-    "n_bg_baseline_runs": 8
+    "n_bg_baseline_runs": 8,
+    "n_flux_sweep_unique": 44,
+    "n_flux_extra_runs": 39,
+    "n_flux_total_runs": 83,
+    "n_flux_matched_rev1": 63,
+    "n_flux_at_t_end_36": 18,
+    "n_flux_at_t_35": 2
   },
   "checks": [
     {
@@ -38,7 +47,7 @@
     },
     {
       "name": "3d_growing_R_glob_max_hi",
-      "val": 0.04510809
+      "val": 0.045108086
     },
     {
       "name": "bg1_L16_reported_R_glob_at_Ract_peak",
@@ -46,7 +55,7 @@
     },
     {
       "name": "bg1_L16_actual_R_glob_max",
-      "val": 0.026632888
+      "val": 0.02663289
     },
     {
       "name": "bg2_L2_initial_t0_R_glob",
@@ -54,7 +63,7 @@
     },
     {
       "name": "bg2_L2_max_gt0_R_glob",
-      "val": 0.00516193
+      "val": 0.005161926
     },
     {
       "name": "2d_bg0_128x64_R_glob_max",
@@ -86,7 +95,7 @@
     },
     {
       "name": "3d_bg0_L32_256x128x160_ratio",
-      "val": 0.658066718
+      "val": 0.658066631
     },
     {
       "name": "3d_bg0_L32_320x160x200_ratio",
@@ -98,15 +107,103 @@
     },
     {
       "name": "patchy_L16_R_glob_max_min",
-      "val": 0.026632888
+      "val": 0.02663289
     },
     {
       "name": "patchy_L16_R_glob_max_max",
-      "val": 0.02703054
+      "val": 0.027030543
     },
     {
       "name": "patchy_M3_L18_R_glob_max",
-      "val": 0.02911978
+      "val": 0.029119779
+    },
+    {
+      "name": "bench_2d_bg0_256x128_t19_dphi",
+      "val": 0.112608395
+    },
+    {
+      "name": "bench_2d_bg0_128x64_t19_dphi",
+      "val": 0.111526928
+    },
+    {
+      "name": "flux_all_max",
+      "val": 0.117440997
+    },
+    {
+      "name": "flux_all_min",
+      "val": 0.007998127
+    },
+    {
+      "name": "flux_3d_max",
+      "val": 0.107743915
+    },
+    {
+      "name": "flux_2d_bg0_384x192_max",
+      "val": 0.114634634
+    },
+    {
+      "name": "flux_bg0_L32_t19_128_ratio",
+      "val": 0.638796867
+    },
+    {
+      "name": "flux_bg0_L32_t19_192_ratio",
+      "val": 0.629382122
+    },
+    {
+      "name": "flux_bg0_L32_t19_256_ratio",
+      "val": 0.626123456
+    },
+    {
+      "name": "flux_bg0_L32_t19_320_ratio",
+      "val": 0.62601374
+    },
+    {
+      "name": "flux_bg0_L32_t19_384_ratio",
+      "val": 0.626092905
+    },
+    {
+      "name": "flux_bg0_L32_all_320_ratio",
+      "val": 0.644898582
+    },
+    {
+      "name": "flux_bg1_L16_128_ratio",
+      "val": 0.705412925
+    },
+    {
+      "name": "flux_bg1_L16_192_ratio",
+      "val": 0.69303083
+    },
+    {
+      "name": "flux_bg1_L16_256_ratio",
+      "val": 0.662236723
+    },
+    {
+      "name": "flux_bg1_L16_320_ratio",
+      "val": 0.635911742
+    },
+    {
+      "name": "flux_bg1_M4s4g6_256_ratio",
+      "val": 0.813444274
+    },
+    {
+      "name": "flux_bg1_M4s4g6_320_ratio",
+      "val": 0.792370747
+    },
+    {
+      "name": "flux_patchy_L16_min",
+      "val": 0.073413759
+    },
+    {
+      "name": "flux_patchy_L16_max",
+      "val": 0.090176216
+    },
+    {
+      "name": "flux_patchy_M3_L18",
+      "val": 0.086388105
+    },
+    {
+      "name": "flux_bg_only_bg1_384_max",
+      "val": 0.03630447
     }
   ]
 }

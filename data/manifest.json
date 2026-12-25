@@ -59,6 +59,24 @@
       "gz_bytes": 21972,
       "raw_sha256": "63e42d4905a2fe6359875705e984e4cb59e1f844f02af189c4fb7446ba21c93f",
       "raw_bytes": 143994
+    },
+    "solve_flux.cpp.gz": {
+      "gz_sha256": "b86ed8c4c9a2bd20ed1cb835544ec2e6a29562db00f98d654c7d805b55227141",
+      "gz_bytes": 12831,
+      "raw_sha256": "9fc25ba9ce755bec5dad7abdc29df8749cff133019e39fefe68ac236269a0b7a",
+      "raw_bytes": 58870
+    },
+    "flux_sweeps.json.gz": {
+      "gz_sha256": "63db39fe16da9809b7ca34fd6b9b7a0da1154ab40821a783cb1639c9f0a28cd0",
+      "gz_bytes": 307825,
+      "raw_sha256": "42a83e3bf7fb6fe263bf731fb981e6b5354cfbf654fa5a21f13752bee51138c6",
+      "raw_bytes": 1163935
+    },
+    "flux_baselines_and_refinement.json.gz": {
+      "gz_sha256": "ec8d2dbefe9265b99a5036be06bdd415258c38d0deec3f7df6019ebc18a7ce99",
+      "gz_bytes": 229276,
+      "raw_sha256": "f57cba871e2fbf2ca47ba850e4cc683e1b42ac2a202873d88c65298408cae2f8",
+      "raw_bytes": 897468
     }
   }
 }

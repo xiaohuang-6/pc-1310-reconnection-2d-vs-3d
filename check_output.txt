@@ -1,3 +1,4 @@
 PC-1310 PHYSICS VERIFICATION: PASS
-shards=5 physics_checks_verified=2 manifest_files=7
-tamper_tests={'bad_manifest_sha': 'REJECTED', 'perturbed_shard_count': 'REJECTED', 'perturbed_observable': 'REJECTED', 'perturbed_flag': 'REJECTED'}
+shards=5 extra_archives=2 physics_checks_verified=20 manifest_files=10
+run_records=46 unique_configs=44 inc_strict=31 inc_1e4=30 non_peak_t0=1 at_t_end_36=11
+tamper_tests={'bad_manifest_sha': 'REJECTED', 'perturbed_shard_count': 'REJECTED', 'perturbed_peak_rate': 'REJECTED', 'perturbed_t0_flag': 'REJECTED', 'perturbed_grid_ratio': 'REJECTED', 'perturbed_rmix_excess': 'REJECTED'}

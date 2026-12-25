@@ -41,6 +41,24 @@
       "gz_bytes": 36795,
       "raw_sha256": "1f25ce4373070ed4397f9dc09f9f0b72ec14931aa1f25eeee9b8d9c2dd1f3bba",
       "raw_bytes": 147922
+    },
+    "solve_cli.cpp.gz": {
+      "gz_sha256": "225ca0b8ac045959cb79405c5ef57a319986445dd73899d0108ae805bb07a862",
+      "gz_bytes": 11616,
+      "raw_sha256": "bd956dd4d9424179388b42cb154ad967e9881138f12e83e5210b5e86dd494c3a",
+      "raw_bytes": 52300
+    },
+    "refinement_2d_3d.json.gz": {
+      "gz_sha256": "f965e1b801ce5c3bd5d9d8416440e0efd27876c87ec858661edf204dbf9a4e48",
+      "gz_bytes": 38079,
+      "raw_sha256": "bebb740aaebfe62194d930aafba0da06418bf6c860a8ad57de2c1b6e3e77168c",
+      "raw_bytes": 230862
+    },
+    "bg_baselines.json.gz": {
+      "gz_sha256": "f26b9d9334fe2995501aac4bdeac43217b809f114107604ae74ed50eaa6ef2c7",
+      "gz_bytes": 21972,
+      "raw_sha256": "63e42d4905a2fe6359875705e984e4cb59e1f844f02af189c4fb7446ba21c93f",
+      "raw_bytes": 143994
     }
   }
 }

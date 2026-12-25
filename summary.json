@@ -9,22 +9,104 @@
     "results_2.json.gz",
     "results_3.json.gz"
   ],
-  "headline": "46-run 2D vs 3D resistive reconnection comparison (`R_glob_peak in [0.0053, 0.0685]`, `R_loc_max` up to `0.0812`)",
+  "extra_files": [
+    "refinement_2d_3d.json.gz",
+    "bg_baselines.json.gz"
+  ],
+  "headline": "46 archived records (44 unique resistive-MHD runs, eta_b=0.004, eta_0=0.036, di=0); post-t=0 peak R_glob_max in [0.0054, 0.0685] (3D: [0.0054, 0.0451], 2D: [0.0547, 0.0685]; Bg=2,L=2 excluded as non-growing t=0 max=0.00533); R_3D/R_2D tracks L_active/Lz within -3% to +10% of R_2D (grid uncertainty ~+/-0.02 on R_3D/R_2D at Bg=0,L=32 despite >=25% raw-rate drift)",
   "metrics": {
-    "n_runs": 46
+    "n_run_records": 46,
+    "n_unique_configs": 44,
+    "n_Rglob_max_gt_reported_strict": 31,
+    "n_Rglob_max_gt_reported_1e4": 30,
+    "n_Rglob_max_gt_reported_unique": 30,
+    "n_non_peak_t0_runs": 1,
+    "n_growing_records": 45,
+    "n_at_t_end_36": 11,
+    "n_at_t_35": 3,
+    "n_refinement_runs": 11,
+    "n_bg_baseline_runs": 8
   },
   "checks": [
     {
-      "fn": "ALL",
-      "kind": "agg_runs_sum_max",
-      "key": "R_glob_peak",
+      "name": "all_growing_R_glob_max_hi",
       "val": 0.068546381
     },
     {
-      "fn": "ALL",
-      "kind": "agg_runs_sum_min",
-      "key": "R_glob_peak",
+      "name": "all_growing_R_glob_max_lo",
+      "val": 0.005413912
+    },
+    {
+      "name": "3d_growing_R_glob_max_hi",
+      "val": 0.04510809
+    },
+    {
+      "name": "bg1_L16_reported_R_glob_at_Ract_peak",
+      "val": 0.023912306
+    },
+    {
+      "name": "bg1_L16_actual_R_glob_max",
+      "val": 0.026632888
+    },
+    {
+      "name": "bg2_L2_initial_t0_R_glob",
       "val": 0.0053344708
+    },
+    {
+      "name": "bg2_L2_max_gt0_R_glob",
+      "val": 0.00516193
+    },
+    {
+      "name": "2d_bg0_128x64_R_glob_max",
+      "val": 0.038791321
+    },
+    {
+      "name": "2d_bg0_192x96_R_glob_max",
+      "val": 0.055560987
+    },
+    {
+      "name": "2d_bg0_256x128_R_glob_max",
+      "val": 0.068546381
+    },
+    {
+      "name": "2d_bg0_320x160_R_glob_max",
+      "val": 0.078463658
+    },
+    {
+      "name": "2d_bg0_384x192_R_glob_max",
+      "val": 0.0859236
+    },
+    {
+      "name": "3d_bg0_L32_128x64x80_ratio",
+      "val": 0.680674654
+    },
+    {
+      "name": "3d_bg0_L32_192x96x120_ratio",
+      "val": 0.668545125
+    },
+    {
+      "name": "3d_bg0_L32_256x128x160_ratio",
+      "val": 0.658066718
+    },
+    {
+      "name": "3d_bg0_L32_320x160x200_ratio",
+      "val": 0.649662523
+    },
+    {
+      "name": "3d_bg0_L32_384x192x160_ratio",
+      "val": 0.643965174
+    },
+    {
+      "name": "patchy_L16_R_glob_max_min",
+      "val": 0.026632888
+    },
+    {
+      "name": "patchy_L16_R_glob_max_max",
+      "val": 0.02703054
+    },
+    {
+      "name": "patchy_M3_L18_R_glob_max",
+      "val": 0.02911978
     }
   ]
 }

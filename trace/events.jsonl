@@ -1,1 +1,2 @@
 {"event": "verified_partial_pack", "problem_id": "PC-1310", "shards": 5, "checks": 2, "check_output_sha256": "75690ed337581a6b55150a9ee2646c76fd8f165d50364a6032178dc15b79d120"}
+{"event": "review_revision_1_verified", "problem_id": "PC-1310", "shards": 5, "extra_archives": 2, "manifest_files": 10, "checks": 20, "tamper_tests_rejected": 6, "check_output_sha256": "f7f7655b5df054005257ef0d73aefa2b21684941dfb39b142653508bbd711434"}
